@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Trend Pengembangan Teknologi
-
-</div>
+# Latihan Soal: Trend Pengembangan Teknologi
 
 1. Trend dari semua teknologi saat ini adalah teknologi informasi dan komunikasi, yang dalam bahasa inggrisnya adalah ICT (*information & communication technology*). Dari yang disebutkan berikut ini mana yang tidak termasuk rumpun ICT?
 

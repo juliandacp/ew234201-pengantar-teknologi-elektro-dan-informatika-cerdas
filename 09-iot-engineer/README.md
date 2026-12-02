@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## IOT Engineer
-
-</div>
+# Latihan Soal: IOT Engineer
 
 1. Apa yang dimaksud dengan *Internet of Things* (IoT)?
 

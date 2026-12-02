@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Cyber Security
-
-</div>
+# Latihan Soal: Cyber Security
 
 1. Bagaimana *process* virus bisa menyebar di antar komputer ?
 

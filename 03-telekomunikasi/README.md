@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Telekomunikasi
-
-</div>
+# Latihan Soal: Telekomunikasi
 
 1. Pernyataan berikut ini yang kurang tepat, terkait sistem komunikasi yang menjadi lingkup mata kuliah PTEIC adalah:
 

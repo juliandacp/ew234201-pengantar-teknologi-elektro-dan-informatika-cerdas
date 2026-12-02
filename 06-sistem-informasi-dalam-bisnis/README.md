@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Sistem Informasi dalam Bisnis
-
-</div>
+# Latihan Soal: Sistem Informasi dalam Bisnis
 
 1. Sistem informasi apa yang digunakan untuk mendukung transaksi harian dalam organisasi?
 

@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Elektronika dan Kontrol
-
-</div>
+# Latihan Soal: Elektronika dan Kontrol
 
 1. Dalam suatu sistem, pengontrol secara independen menghitung tegangan atau arus yang dibutuhkan oleh aktuator untuk melakukan pekerjaan dan mengirimkannya. Itu disebut :
 

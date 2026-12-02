@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Software Life Cycle
-
-</div>
+# Latihan Soal: Software Life Cycle
 
 1. Apa yang dimaksud dengan *Maintenance* dalam siklus hidup perangkat lunak?
 

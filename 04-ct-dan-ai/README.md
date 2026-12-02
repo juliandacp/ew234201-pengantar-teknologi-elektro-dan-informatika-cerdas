@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## CT & AI
-
-</div>
+# Latihan Soal: CT & AI
 
 1. Apa contoh dari pengenalan pola dalam analisis data?
 

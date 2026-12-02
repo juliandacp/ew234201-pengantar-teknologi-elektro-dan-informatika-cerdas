@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Smart System
-
-</div>
+# Latihan Soal: Smart System
 
 1. Berikut urutan yang benar untuk membuat suatu "*system* cerdas secara utuh" :
 

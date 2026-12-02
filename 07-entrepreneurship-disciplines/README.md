@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Entrepreneurship Disciplines
-
-</div>
+# Latihan Soal: Entrepreneurship Disciplines
 
 1. Apa perbedaan utama antara *entrepreneurship* dan manajemen?
 

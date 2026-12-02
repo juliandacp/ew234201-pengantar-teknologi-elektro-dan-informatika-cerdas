@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Energi
-
-</div>
+# Latihan Soal: Energi
 
 1. Mana yang termasuk AC tetapi tidak ada dalam DC?
 

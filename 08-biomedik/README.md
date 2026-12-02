@@ -1,10 +1,4 @@
-<div align="center">
-
-# Latihan Soal
-
-## Biomedik
-
-</div>
+# Latihan Soal: Biomedik
 
 1. Manakah teknologi pencitraan dibawah ini yang memberikan efek radiasi?
 
